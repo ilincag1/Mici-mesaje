@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+
+<html lang="ro">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Borcanul nostru ❤️</title>
+
+<style>
+
+body{
+
+    margin:0;
+
+    font-family:Arial,sans-serif;
+
+    background:linear-gradient(135deg,#ffd6e8,#fff4f8);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    height:100vh;
+
+}
+
+.container{
+
+    text-align:center;
+
+    max-width:500px;
+
+    padding:20px;
+
+}
+
+h1{
+
+    color:#d63384;
+
+}
+
+.jar{
+
+    font-size:120px;
+
+    animation:float 2s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+    0%,100%{transform:translateY(0);}
+
+    50%{transform:translateY(-10px);}
+
+}
+
+button{
+
+    margin-top:20px;
+
+    padding:15px 30px;
+
+    font-size:18px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#ff4d88;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.05);
+
+}
+
+.note{
+
+    margin-top:30px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    min-height:120px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+
+    font-size:22px;
+
+    color:#444;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>❤️ Borcanul nostru ❤️</h1>
+
+<div class="jar">🫙</div>
+
+<button onclick="drawNote()">Scoate un bilețel</button>
+
+<div class="note" id="note">
+
+Apasă pe buton ❤️
+
+</div>
+
+</div>
+
+<script>
+
+const notes=[
+
+"Tu ești persoana mea preferată.❤️",
+
+"Esti cea mai importanta persoana din viata mea.",
+
+"Abia aștept să te îmbrățișez.",
+
+"Sunt mândră de tine.",
+
+"Imi place cum ma sustii si ma faci sa rad cand sunt suparata",
+
+"Imi doresc să ne facem cât mai multe amintiri împreună.",
+
+"Îmi faci viața mai frumoasă.",
+
+"Imi place sa te ascult vorbind fericit despre ceva ce iti place mult."
+
+"Imi place ca esti calm si ai rabdare cu mine."
+
+"Ma faci sa ma simt in siguranta atunci cand sunt cu tine."
+
+"Multumesc ca ai ramas langa mine si in momentele grele si atunci cand gresesc."
+
+"Ador sa te vad fericit si sa te vad zambind"
+
+"Multumesc pentru tot ce ai facut pentru mine"
+
+"Promit ca incerc sa inteleg cum te simti si sa ma schimb"
+
+"Multumesc ca incerci"
+
+"Multumesc pentru toate imbratisarile si amintirile frumoase"
+
+"Daca vreodata te simti suparat sa stii ca eu cred in tine si poti sa reusesi orice iti doresti."
+
+"Abia astept sa vad ce ne rezerva viata."
+
+"Esti persoana cu care ma simt acasa."
+
+"Esti tot ceea ce mi am dorit vreodata."
+
+"Esti cel mai bun iubit." 
+
+];
+
+
+function drawNote(){
+
+const random=Math.floor(Math.random()*notes.length);
+
+document.getElementById("note").innerHTML=notes[random];
+
+}
+
+</script>
+
+</body>
+
+</html>
